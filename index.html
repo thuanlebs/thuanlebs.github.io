@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lê Minh Thuận Portfolio</title>
+<meta name="description" content="Lê Minh Thuận — Kỹ sư phần mềm, dữ liệu và AI cho tiếng Việt. Nghiên cứu truy hồi thông tin y tế, hệ thống web full-stack và data engineering.">
+<meta property="og:title" content="Lê Minh Thuận — Portfolio">
+<meta property="og:description" content="Kỹ sư phần mềm · Dữ liệu · AI cho tiếng Việt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE tự tin, hiện đại, hợp phòng phỏng vấn kỹ thuật
+   IDEA màn hình thiết bị đo trong đêm: lưới tọa độ, mạng nút dữ liệu, kim cam
+   PICTURE mạng lưới nút chuyển động sau tên + bảng đo Recall@10 phát sáng
+   COLOUR nền than chì #0b0d12, chữ #eef0f4, cam #ff5a1f, xanh trời #5cc8ff
+   TYPE Geist 800 tiêu đề, Geist thân, Geist Mono số liệu
+   LAYOUT hero toàn màn, thông số dưới tên; điện thoại xếp dọc */
+:root{color-scheme:dark;--bg:#0b0d12;--bg2:#10131a;--card:#141821;--line:#232837;--ink:#eef0f4;--mute:#9aa2b1;--acc:#ff5a1f;--acc2:#ffb35c;--sky:#5cc8ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+::selection{background:var(--acc);color:#111}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(56px,8vw,110px);position:relative}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:30}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(11,13,18,.82);backdrop-filter:blur(12px);border-color:var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;min-height:64px}
+.logo{font-weight:800;margin-right:auto;display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font:700 12px "Geist Mono",monospace;color:#111;font-style:normal}
+nav a.l{text-decoration:none;color:var(--mute);font-size:15px;position:relative;padding:8px 0}
+nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--acc);transform:scaleX(0);transition:transform .25s}
+nav a.l:hover,nav a.l.on{color:var(--ink)}
+nav a.l:hover::after,nav a.l.on::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;border:1px solid transparent;background:linear-gradient(135deg,var(--acc),#ff7a2f);color:#111;font:600 15px Geist,sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 30px -10px rgba(255,90,31,.7)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -10px rgba(255,90,31,.85)}
+.btn.ghost{background:rgba(255,255,255,.04);color:var(--ink);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--mute)}
+.btn svg{width:18px;height:18px;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.hero{min-height:100svh;display:grid;align-items:center;padding-top:90px;padding-bottom:70px;overflow:hidden;position:relative}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.glow{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60% 50% at 75% 30%,rgba(255,90,31,.18),transparent 70%),radial-gradient(50% 50% at 15% 80%,rgba(92,200,255,.12),transparent 70%)}
+.gridbg{position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.25;-webkit-mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(20,24,33,.7);font-size:14px;color:var(--mute);margin-bottom:22px}
+.badge b{width:8px;height:8px;border-radius:50%;background:#3ddc84;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,220,132,.6)}70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+h1{font-size:clamp(42px,7vw,84px);line-height:1.02;letter-spacing:-.035em;margin:0 0 18px;font-weight:800;text-wrap:balance}
+.grad{background:linear-gradient(100deg,#fff 15%,var(--acc2) 55%,var(--acc) 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:500 clamp(18px,2.4vw,24px) Geist,sans-serif;color:var(--mute);margin:0 0 18px;min-height:1.6em}
+.role span{color:var(--ink)}
+.cur{display:inline-block;width:2px;height:1em;background:var(--acc);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{font-size:18px;color:var(--mute);max-width:60ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(40px,6vw,70px)}
+.spec{padding:20px;border-radius:16px;background:rgba(20,24,33,.72);border:1px solid var(--line);backdrop-filter:blur(6px)}
+.spec strong{display:block;font:500 clamp(28px,3.6vw,40px)/1.05 "Geist Mono",monospace;white-space:nowrap}
+.spec .lb{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.hint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);z-index:1;width:26px;height:42px;border:2px solid var(--line);border-radius:14px}
+.hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--acc);animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translateY(14px);opacity:0}}
+.kick{font:500 14px "Geist Mono",monospace;color:var(--acc);margin:0 0 10px}
+h2{font-size:clamp(32px,4.4vw,54px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;text-wrap:balance;font-weight:800}
+h3{font-size:21px;line-height:1.2;margin:0;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:18px;max-width:62ch;margin:0 0 34px}
+.gauge{position:relative;border-radius:22px;padding:clamp(22px,4vw,44px);background:linear-gradient(180deg,#121621,#0e1118);border:1px solid var(--line);overflow:hidden}
+.gauge::before{content:"";position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--acc),var(--sky),transparent)}
+.ghead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:26px}
+.ghead h2{font-size:clamp(26px,3.4vw,40px)}
+.big{font:500 clamp(52px,8vw,100px)/1 "Geist Mono",monospace;color:var(--acc);text-align:right;white-space:nowrap;text-shadow:0 0 40px rgba(255,90,31,.45)}
+.big small{display:block;font:400 14px Geist,sans-serif;color:var(--mute);text-shadow:none;margin-top:8px;white-space:normal}
+.meter{display:grid;grid-template-columns:minmax(9em,14em) minmax(0,1fr) max-content;gap:8px 20px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.meter .nm{font-size:16px;font-weight:500}
+.meter .nm small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.scale{position:relative;height:34px;border-radius:8px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 10%),#0a0c11}
+.scale .full,.scale .now{position:absolute;top:7px;bottom:7px;left:0;width:0;border-radius:5px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.scale .full{background:linear-gradient(90deg,#2b3242,#3d4659)}
+.scale .now{background:linear-gradient(90deg,#ff3d00,var(--acc2));box-shadow:0 0 18px rgba(255,90,31,.6);transition-delay:.6s}
+.val{font:500 15px "Geist Mono",monospace;white-space:nowrap;text-align:right;color:var(--mute)}
+.val em{font-style:normal;color:var(--acc2)}
+.key{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:var(--mute);margin-top:16px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:7px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 15px Geist,sans-serif;cursor:pointer;transition:all .2s}
+.chip:hover{color:var(--ink);border-color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--ink);color:#111;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:20px}
+.card{--mx:50%;--my:50%;position:relative;border-radius:20px;padding:26px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;transition:transform .25s ease,border-color .25s,box-shadow .25s;overflow:hidden;animation:pop .5s both}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(255,140,60,.13),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:#3a4256;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.card:hover::before{opacity:1}
+.card.feat{background:linear-gradient(160deg,rgba(255,90,31,.11),var(--card) 45%)}
+.card.feat::after{content:"Nổi bật";position:absolute;top:22px;right:22px;font:500 12px "Geist Mono",monospace;color:#111;background:var(--acc2);padding:3px 10px;border-radius:999px}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.ico{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line);flex:none}
+.ico svg{width:24px;height:24px;stroke:var(--acc2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font:13px "Geist Mono",monospace;color:var(--mute)}
+.meta .st{color:var(--sky)}
+.card p{margin:0;font-size:15.5px;color:#c8cdd7}
+.card ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--mute)}
+.card ul li{margin:3px 0}
+.card ul li::marker{color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:12.5px;padding:4px 10px;border-radius:7px;background:#1c2130;color:#cfd5df;border:1px solid #262c3b}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--line)}
+.links a{color:var(--sky);font-weight:500;text-decoration:none;overflow-wrap:anywhere}
+.links a:hover{text-decoration:underline}
+.links small{color:var(--mute);display:inline-flex;gap:6px;align-items:center;font-size:13px}
+.pres{border:0;background:none;color:var(--ink);font:500 14px Geist,sans-serif;cursor:pointer;min-height:44px;padding:0}
+.pres:hover{color:var(--acc2)}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px)}
+.tl{list-style:none;margin:30px 0 0;padding:0 0 0 28px;position:relative}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:30px;width:2px;background:linear-gradient(var(--acc),var(--sky))}
+.tl li{position:relative;padding:0 0 28px}
+.tl li::before{content:"";position:absolute;left:-28px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg2);border:3px solid var(--acc)}
+.tl time{font:500 13px "Geist Mono",monospace;color:var(--acc2)}
+.tl b{display:block;font-size:18px;margin:2px 0}
+.tl span{color:var(--mute);font-size:15px}
+.skills{display:grid;gap:22px;margin-top:30px}
+.sk b{font-size:15px;display:block;margin-bottom:8px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{font-size:14px;padding:6px 12px;border-radius:9px;background:var(--card);border:1px solid var(--line);transition:all .2s}
+.pills span:hover{border-color:var(--acc);color:var(--acc2);transform:translateY(-2px)}
+footer{position:relative;overflow:hidden}
+footer .glow2{position:absolute;inset:0;background:radial-gradient(50% 80% at 50% 100%,rgba(255,90,31,.22),transparent 70%);pointer-events:none}
+footer .wrap{position:relative;text-align:center}
+footer h2{font-size:clamp(34px,5.4vw,64px)}
+footer p.d{color:var(--mute);max-width:56ch;margin:0 auto 30px;font-size:18px}
+footer .cta{justify-content:center}
+.copy{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+#show{position:fixed;inset:0;z-index:40;background:radial-gradient(70% 60% at 80% 10%,rgba(255,90,31,.14),transparent 70%),#0b0d12;display:none;flex-direction:column}
+#show.on{display:flex;animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+#show .top{display:flex;justify-content:space-between;align-items:center;padding:12px max(4vw,16px);font:14px "Geist Mono",monospace;color:var(--mute)}
+#show .bar{height:3px;background:var(--line);margin:0 max(4vw,16px)}
+#show .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .4s}
+#slides{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#slides::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:start;overflow-y:auto;padding:clamp(24px,5vw,64px) max(6vw,18px);display:grid;align-content:center}
+.sl .in{max-width:1040px;margin:0 auto;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.sl .ico{width:clamp(64px,9vw,110px);height:clamp(64px,9vw,110px);border-radius:24px}
+.sl .ico svg{width:55%;height:55%}
+.sl .no{font:500 15px "Geist Mono",monospace;color:var(--acc)}
+.sl h2{font-size:clamp(34px,5.4vw,66px);margin:8px 0 14px}
+.sl p{font-size:clamp(17px,2vw,21px);color:#c8cdd7;max-width:60ch;margin:0 0 14px}
+.sl ul{font-size:clamp(16px,1.8vw,19px);color:var(--mute);padding-left:20px;columns:2 18em;column-gap:40px;margin:0 0 18px}
+.sl li{margin:5px 0;break-inside:avoid}
+.sl li::marker{color:var(--acc)}
+#show .bot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px max(4vw,16px)}
+#show button{min-height:46px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Geist,sans-serif;cursor:pointer}
+#show button:hover:not(:disabled){border-color:var(--acc)}
+#show button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:center}
+.dots i{width:8px;height:8px;border-radius:4px;background:#2b3242;transition:all .3s}
+.dots i.on{background:var(--acc);width:22px}
+@media(max-width:900px){.two,.ghead{grid-template-columns:minmax(0,1fr)}.big{text-align:left}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.meter{grid-template-columns:minmax(0,1fr) max-content}.meter .scale{grid-column:1/-1;grid-row:2}nav a.hide{display:none}.sl .in{grid-template-columns:minmax(0,1fr)}.hint{display:none}.copy{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="prog"></div>
+<nav id="nav"><div class="wrap"><a class="logo" href="#top"><i>LMT</i>Lê Minh Thuận</a><a class="l hide" href="#nghien-cuu">Nghiên cứu</a><a class="l" href="#du-an">Dự án</a><a class="l hide" href="#kinh-nghiem">Kinh nghiệm</a><a class="l" href="#lien-he">Liên hệ</a></div></nav>
+
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="glow"></div><div class="gridbg"></div>
+  <div class="wrap">
+    <div class="badge"><b></b>Đang tìm cơ hội mới tại TP. Hồ Chí Minh</div>
+    <h1>Xin chào, tôi là <span class="grad">Lê Minh Thuận</span></h1>
+    <p class="role">Tôi là <span id="typed">kỹ sư phần mềm</span><i class="cur"></i></p>
+    <p class="lead">Tốt nghiệp Kỹ thuật phần mềm (ĐH Mở TP.HCM, 2025), đang học Thạc sĩ CNTT tại UIT. Từng làm data engineering với Airbyte, Airflow, dbt, ClickHouse và Cube.js. Hiểu sản phẩm từ code đến dashboard, nói được với cả kỹ sư lẫn khách hàng.</p>
+    <div class="cta">
+      <button class="btn" id="startShow" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Trình chiếu dự án</button>
+      <a class="btn ghost" href="https://github.com/thuanlebs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>github.com/thuanlebs</a>
+    </div>
+    <div class="specs" id="specs"></div>
+  </div>
+  <div class="hint" aria-hidden="true"></div>
+</header>
+
+<section class="band" id="nghien-cuu"><div class="wrap">
+  <p class="kick rv">// nghiên cứu nổi bật</p>
+  <div class="gauge rv" id="gauge">
+    <div class="ghead">
+      <div><h2>Gõ không dấu, hệ thống tìm kiếm y tế mất gần hết độ chính xác</h2><p class="sub" style="margin:0">Recall@10 trên bộ ViHealthQA, đo bằng thư viện vi-retrieval-kit tự viết, lần chạy ngày 01/12/2026.</p></div>
+      <div class="big"><span id="drop">90</span>%<small>mức giảm tương đối của e5-large khi câu hỏi bị bỏ dấu</small></div>
+    </div>
+    <div id="meters"></div>
+    <div class="key"><span><i style="background:#3d4659"></i>Câu hỏi gõ đúng</span><span><i style="background:var(--acc)"></i>Câu hỏi bỏ dấu</span><span>Mỗi vạch chia 10%</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="du-an" style="padding-top:0"><div class="wrap">
+  <p class="kick rv">// sản phẩm trên GitHub</p>
+  <h2 class="rv">Chín dự án, từ nghiên cứu đến full-stack</h2>
+  <p class="sub rv">Repo riêng tư được demo trực tiếp khi phỏng vấn. Bấm "Trình chiếu" trên từng thẻ để xem toàn màn hình.</p>
+  <div class="filters" role="group" aria-label="Lọc dự án" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band alt" id="kinh-nghiem"><div class="wrap two">
+  <div class="rv">
+    <p class="kick">// hành trình</p>
+    <h2>Kinh nghiệm và học vấn</h2>
+    <ul class="tl" id="tl"></ul>
+  </div>
+  <div class="rv">
+    <p class="kick">// công cụ</p>
+    <h2>Kỹ năng</h2>
+    <div class="skills" id="skills"></div>
+  </div>
+</div></section>
+
+<footer class="band" id="lien-he"><div class="glow2"></div><div class="wrap">
+  <p class="kick rv">// liên hệ</p>
+  <h2 class="rv">Muốn xem kỹ hơn một dự án?</h2>
+  <p class="d rv">Tôi có thể chạy demo trực tiếp, đi qua kiến trúc và giải thích các quyết định kỹ thuật, kể cả với repo riêng tư.</p>
+  <div class="cta rv"><a class="btn" href="https://github.com/thuanlebs" target="_blank" rel="noopener">Xem GitHub</a><button class="btn ghost" type="button" id="startShow2">Trình chiếu dự án</button></div>
+  <div class="copy"><span>© 2026 Lê Minh Thuận · TP. Hồ Chí Minh</span><span>Dùng phím ← → để chuyển slide khi trình chiếu</span></div>
+</div></footer>
+
+<div id="show" role="dialog" aria-modal="true" aria-label="Trình chiếu dự án">
+  <div class="top"><span id="cnt">1 / 9</span><button type="button" id="close">Đóng ✕</button></div>
+  <div class="bar"><i id="pbar"></i></div>
+  <div id="slides"></div>
+  <div class="bot"><button type="button" id="prev">← Trước</button><div class="dots" id="dots"></div><button type="button" id="next">Tiếp →</button></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+{
+const ICON={
+ search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6M11 8v6"/>',
+ box:'<path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/>',
+ chart:'<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>',
+ car:'<path d="M5 17h14M3 13l2-6h14l2 6v4H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/>',
+ grid:'<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>',
+ db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+ bed:'<path d="M3 18V6M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="10.5" r="2"/>',
+ cart:'<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/>',
+ code:'<path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24">${ICON[k]}</svg>`;
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fmt=n=>n.toLocaleString('vi-VN');
+
+$('specs').innerHTML=specs.map(([n,u,l])=>`<div class="spec"><strong><span class="cnt" data-to="${n}">${fmt(n)}</span>${u}</strong><span class="lb">${l}</span></div>`).join('');
+$('meters').innerHTML=meters.map(m=>`<div class="meter"><div class="nm">${m.n}<small>${m.d}</small></div><div class="scale">${m.a!=null?`<div class="full" data-w="${m.a}"></div>`:''}<div class="now" data-w="${m.b}"></div></div><div class="val">${m.a!=null?m.a.toFixed(1).replace('.',',')+'% → ':''}<em>${m.b.toFixed(1).replace('.',',')}%</em></div></div>`).join('');
+
+const countUp=(el,to)=>{if(RM){el.textContent=fmt(to);return}const t0=performance.now(),d=1600;const step=t=>{const p=Math.min(1,(t-t0)/d),e=1-(1-p)**3;el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+document.querySelectorAll('.cnt').forEach(el=>countUp(el,+el.dataset.to));
+
+const link=p=>{const r=[p.repo,p.repo2].filter(Boolean);return p.priv?`<small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Riêng tư · demo khi phỏng vấn</small>`:`<span>${r.map(x=>`<a href="${GH}${x}" target="_blank" rel="noopener">${x} ↗</a>`).join(' · ')}</span>`};
+let cur='all';
+const render=()=>{
+ $('filters').innerHTML=cats.map(([k,v])=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k===cur}">${v} · ${k==='all'?P.length:P.filter(p=>p.cat===k).length}</button>`).join('');
+ $('grid').innerHTML=P.filter(p=>cur==='all'||p.cat===cur).map((p,i)=>`<article class="card${p.feat?' feat':''}" style="animation-delay:${i*70}ms"><div class="ico">${svg(p.ic)}</div><div class="meta"><span>${p.year}</span><span class="st">${p.st}</span></div><h3>${p.name}</h3><p>${p.sum}</p><ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="links">${link(p)}<button class="pres" type="button" data-i="${P.indexOf(p)}">Trình chiếu ▶</button></div></article>`).join('');
+};
+render();
+$('filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;render()});
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.pres');if(b)openShow(+b.dataset.i)});
+if(!RM&&matchMedia('(hover:hover)').matches){
+ $('grid').addEventListener('pointermove',e=>{const c=e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`perspective(900px) rotateX(${(.5-y)*5}deg) rotateY(${(x-.5)*6}deg) translateY(-4px)`});
+ $('grid').addEventListener('pointerout',e=>{const c=e.target.closest('.card');if(c&&!c.contains(e.relatedTarget))c.style.transform=''});
+}
+$('tl').innerHTML=tl.map(([t,b,s])=>`<li><time>${t}</time><b>${b}</b><span>${s}</span></li>`).join('');
+$('skills').innerHTML=skills.map(([a,b])=>`<div class="sk"><b>${a}</b><div class="pills">${b.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+if(!RM){const el=$('typed');let ri=0,ci=roles[0].length,del=true;const tick=()=>{if(del){ci--;if(ci<=0){del=false;ri=(ri+1)%roles.length}}else{ci++;if(ci>=roles[ri].length){del=true;el.textContent=roles[ri];setTimeout(tick,1800);return}}el.textContent=roles[ri].slice(0,Math.max(0,ci));setTimeout(tick,del?35:70)};setTimeout(tick,2200)}
+
+let gaugeDone=false;
+const fillGauge=()=>{if(gaugeDone)return;gaugeDone=true;$('gauge').querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');countUp($('drop'),90)};
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add('in');if(en.target.id==='gauge')fillGauge();io.unobserve(en.target)}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.rv:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight){el.classList.add('in');if(el.id==='gauge')fillGauge()}}),1200);
+
+const secs=['nghien-cuu','du-an','kinh-nghiem','lien-he'].map(id=>$(id));
+const onScroll=()=>{const h=document.documentElement,p=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);$('prog').style.width=p*100+'%';$('nav').classList.toggle('solid',h.scrollTop>30);let a=null;secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)a=s.id});document.querySelectorAll('nav a.l').forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+a))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+{const cv=$('net'),cx=cv.getContext('2d');let W=0,H=0,pts=[],raf=0,vis=true;const dpr=Math.min(2,devicePixelRatio||1),mouse={x:-999,y:-999};
+const size=()=>{W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(90,W*H/16000));let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;pts=Array.from({length:n},()=>({x:r()*W,y:r()*H,vx:(r()-.5)*.35,vy:(r()-.5)*.35,o:r()<.12}))};
+const draw=()=>{cx.clearRect(0,0,W,H);
+ if(!RM)for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+ for(let i=0;i<pts.length;i++){const a=pts[i];for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){cx.strokeStyle=`rgba(150,170,200,${(1-d/130)*.22})`;cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+  const dm=Math.hypot(a.x-mouse.x,a.y-mouse.y);if(dm<170){cx.strokeStyle=`rgba(255,120,50,${(1-dm/170)*.6})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}
+  cx.fillStyle=a.o?'#ff7a3d':'rgba(200,215,235,.7)';cx.beginPath();cx.arc(a.x,a.y,a.o?2.6:1.6,0,7);cx.fill()}
+ if(!RM&&vis)raf=requestAnimationFrame(draw)};
+const netRO=new ResizeObserver(()=>{size();if(RM)draw()});netRO.observe(cv);
+const hero=cv.parentElement;
+hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
+hero.addEventListener('pointerleave',()=>{mouse.x=mouse.y=-999});
+const netIO=new IntersectionObserver(([en])=>{vis=en.isIntersecting;cancelAnimationFrame(raf);if(vis||RM)draw()});netIO.observe(cv);}
+
+const sl=$('slides'),show=$('show');
+sl.innerHTML=P.map((p,i)=>`<section class="sl"><div class="in"><div class="ico">${svg(p.ic)}</div><div><div class="no">${String(i+1).padStart(2,'0')} / ${P.length} · ${p.year} · ${p.st}</div><h2>${p.name}</h2><p>${p.sum}</p><ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></div></section>`).join('');
+$('dots').innerHTML=P.map(()=>'<i></i>').join('');
+let idx=0;
+const mark=()=>{$('cnt').textContent=`${idx+1} / ${P.length}`;$('pbar').style.width=(idx+1)/P.length*100+'%';[...$('dots').children].forEach((d,j)=>d.classList.toggle('on',j===idx));$('prev').disabled=idx===0;$('next').textContent=idx===P.length-1?'Kết thúc ✓':'Tiếp →'};
+const go=i=>{idx=Math.max(0,Math.min(P.length-1,i));sl.scrollTo({left:sl.clientWidth*idx,behavior:RM?'auto':'smooth'});mark()};
+const openShow=i=>{show.classList.add('on');document.body.style.overflow='hidden';requestAnimationFrame(()=>{sl.scrollLeft=sl.clientWidth*i;idx=i;mark();$('next').focus()})};
+const closeShow=()=>{show.classList.remove('on');document.body.style.overflow=''};
+let st;sl.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{idx=Math.round(sl.scrollLeft/sl.clientWidth);mark()},90)});
+$('startShow').onclick=()=>openShow(0);$('startShow2').onclick=()=>openShow(0);
+$('prev').onclick=()=>go(idx-1);$('next').onclick=()=>idx===P.length-1?closeShow():go(idx+1);$('close').onclick=closeShow;
+document.addEventListener('keydown',e=>{if(!show.classList.contains('on'))return;if(e.key==='ArrowRight'){e.preventDefault();go(idx+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx-1)}if(e.key==='Escape')closeShow()});
+}
+</script>
+</body>
+</html>
