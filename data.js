@@ -235,7 +235,7 @@ const tl = [
   [
     "Giải thưởng",
     "Giải Khuyến khích Nghiên cứu khoa học sinh viên cấp trường",
-    "Đề tài: Nhận diện sâu bệnh trên cây trồng bằng AI, giúp phát hiện sớm để kịp thời xử lý",
+    "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases). Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết",
   ],
   [
     "2026",
