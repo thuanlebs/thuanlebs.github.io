@@ -218,6 +218,11 @@ const tl = [
     "Rèn luyện tiếng Anh chuyên sâu để làm việc với khách hàng, đối tác và tài liệu quốc tế",
   ],
   [
+    "03/2026",
+    "Chứng chỉ · NVIDIA Deep Learning Institute",
+    "AI for Anomaly Detection",
+  ],
+  [
     "01/2026 – 04/2026",
     "Sales Executive · Tech Horizon Corp",
     "Hỗ trợ đội kinh doanh trong quy trình bán hàng cho khách hàng doanh nghiệp",
@@ -229,18 +234,14 @@ const tl = [
   ],
   [
     "2025",
-    "Cử nhân Kỹ thuật phần mềm · ĐH Mở TP.HCM",
-    "Đang học thêm văn bằng hai Ngôn ngữ Anh",
+    "Cử nhân ngành Khoa học Máy tính · Trường Đại Học Mở Thành Phố Hồ Chí Minh",
+    "Chuyên ngành công nghệ phần mềm ",
   ],
   [
-    "Giải thưởng",
-    "Giải Khuyến khích Nghiên cứu khoa học sinh viên cấp trường",
-    "Ghi nhận cho đề tài nghiên cứu khoa học thực hiện trong thời gian học đại học",
-  ],
-  [
-    "2026",
-    "Chứng chỉ · NVIDIA Deep Learning Institute",
-    "AI for Anomaly Detection",
+    "2024",
+    "Giải Khuyến khích NCKH sinh viên cấp trường · ĐH Mở TP.HCM",
+    "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases)",
+    "Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết.",
   ],
 ];
 
@@ -275,7 +276,7 @@ const skills = [
 const roles = [
   "kỹ sư phần mềm",
   "data engineer",
-  "nhà nghiên cứu NLP tiếng Việt",
+  // "nhà nghiên cứu NLP tiếng Việt",
   "người làm sales hiểu công nghệ",
   "người nối kỹ thuật với khách hàng",
 ];
