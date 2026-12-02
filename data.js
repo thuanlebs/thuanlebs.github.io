@@ -209,7 +209,7 @@ const cats = [
 const tl = [
   [
     "2026 – nay",
-    "Thạc sĩ CNTT · Đại Học Công nghệ Thông tin (UIT) · Trường Đại Học Quốc Gia TP.HCM",
+    "Thạc sĩ CNTT · Đại Học Công nghệ Thông tin (UIT)  Trường Đại Học Quốc Gia TP.HCM",
     "Nghiên cứu NLP và AI với các nghiên cứu khoa học",
   ],
   [
@@ -240,8 +240,9 @@ const tl = [
   [
     "2024",
     "Giải Khuyến khích NCKH sinh viên cấp trường · ĐH Mở TP.HCM",
-    "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases)",
-    "Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết.",
+    // "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases).Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết.",
+    "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases).",
+    "Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo.",
   ],
 ];
 
