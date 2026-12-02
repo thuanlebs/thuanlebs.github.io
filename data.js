@@ -261,14 +261,9 @@ const tl = [
   [
     "2024",
     "Giải Khuyến khích NCKH sinh viên cấp trường · ĐH Mở TP.HCM",
-<<<<<<< HEAD
     // "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases).Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết.",
     "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases).",
     "Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo.",
-=======
-    "Đề tài: Xây dựng mô hình nhận dạng sâu bệnh trên lá lúa bằng thị giác máy tính",
-    "Thành viên nhóm 3 người: thu thập dữ liệu, nghiên cứu bộ phân lớp học máy. Mô hình EfficientNetB3 nhận diện 13 loại bệnh, độ chính xác khoảng 85%",
->>>>>>> 0980e91626a0a17276093197d456c1bcb98c0d50
   ],
 ];
 
