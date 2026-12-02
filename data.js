@@ -6,7 +6,10 @@
 // LIÊN HỆ — điền vào là nút tự hiện trên trang (để trống '' thì nút ẩn)
 // linkedin: dán nguyên link hồ sơ, ví dụ 'https://www.linkedin.com/in/ten-cua-ban'
 // zalo: số điện thoại Zalo, viết liền, ví dụ '0901234567'
-const contact = { linkedin: "", zalo: "" };
+const contact = {
+  linkedin: "https://www.linkedin.com/in/thuanlebs/",
+  zalo: "0876019798",
+};
 
 // Đường dẫn GitHub gốc
 const GH = "https://github.com/thuanlebs/";
@@ -207,12 +210,12 @@ const tl = [
   [
     "2026 – nay",
     "Thạc sĩ CNTT · Đại Học Công nghệ Thông tin (UIT) · Trường Đại Học Quốc Gia TP.HCM",
-    "Nghiên cứu NLP và truy hồi thông tin cho y tế tiếng Việt",
+    "Nghiên cứu NLP và AI với các nghiên cứu khoa học",
   ],
   [
     "2026 – nay",
     "Sinh viên ngôn ngữ anh · Trường Đại Học Mở Thành Phố Hồ Chí Minh",
-    "Rèn tiếng Anh chuyên sâu để làm việc với khách hàng, đối tác và tài liệu quốc tế",
+    "Rèn luyện tiếng Anh chuyên sâu để làm việc với khách hàng, đối tác và tài liệu quốc tế",
   ],
   [
     "01/2026 – 04/2026",
@@ -243,7 +246,7 @@ const skills = [
     [
       "Hỗ trợ bán hàng B2B",
       "Trình bày giải pháp kỹ thuật cho khách hàng",
-      "Phân tích và chấm điểm lead",
+      // "Phân tích và chấm điểm lead",
     ],
   ],
   ["Ngôn ngữ lập trình", ["Python", "Java", "JavaScript", "SQL"]],
