@@ -62,12 +62,13 @@ const cats=[['all','Tất cả'],['ai','Nghiên cứu & AI'],['web','Web full-st
 // Kinh nghiệm & học vấn: [thời gian, tiêu đề, mô tả]
 const tl=[
  ['2026 – nay','Thạc sĩ CNTT · ĐH Công nghệ Thông tin (UIT)','Nghiên cứu NLP và truy hồi thông tin cho y tế tiếng Việt'],
+ ['01/2026 – 04/2026','Sales Executive · Tech Horizon Corp','Hỗ trợ đội kinh doanh trong quy trình bán hàng cho khách hàng doanh nghiệp'],
  ['09/2024 – 01/2026','Developer · Cloud Nine Solutions','Pipeline dữ liệu với Airbyte, Airflow, dbt, ClickHouse; dashboard Cube.js và ReactJS'],
  ['2025','Cử nhân Kỹ thuật phần mềm · ĐH Mở TP.HCM','Đang học thêm văn bằng hai Ngôn ngữ Anh'],
  ['Chứng chỉ','NVIDIA Deep Learning Institute','AI for Anomaly Detection']];
 
 // Kỹ năng: [nhóm, [danh sách]]
-const skills=[['Ngôn ngữ lập trình',['Python','Java','JavaScript','SQL']],['Web',['Spring Boot','Flask','Django','React','Vite','Material UI']],['Dữ liệu',['Airbyte','Airflow','dbt','ClickHouse','Cube.js','MySQL']],['AI / NLP',['BM25','Dense retrieval','Rerank','sentence-transformers','Đánh giá IR']],['Công cụ',['Git','Docker Compose','Postman','Colab','Kaggle','LaTeX']],['Ngoại ngữ',['Tiếng Việt','Tiếng Anh']]];
+const skills=[['Kinh doanh',['Hỗ trợ bán hàng B2B','Trình bày giải pháp kỹ thuật cho khách hàng','Phân tích và chấm điểm lead']],['Ngôn ngữ lập trình',['Python','Java','JavaScript','SQL']],['Web',['Spring Boot','Flask','Django','React','Vite','Material UI']],['Dữ liệu',['Airbyte','Airflow','dbt','ClickHouse','Cube.js','MySQL']],['AI / NLP',['BM25','Dense retrieval','Rerank','sentence-transformers','Đánh giá IR']],['Công cụ',['Git','Docker Compose','Postman','Colab','Kaggle','LaTeX']],['Ngoại ngữ',['Tiếng Việt','Tiếng Anh']]];
 
 // Các vai trò hiện lần lượt ở dòng "Tôi là ..."
-const roles=['kỹ sư phần mềm','data engineer','nhà nghiên cứu NLP tiếng Việt','người nối kỹ thuật với khách hàng'];
+const roles=['kỹ sư phần mềm','data engineer','nhà nghiên cứu NLP tiếng Việt','người làm sales hiểu công nghệ','người nối kỹ thuật với khách hàng'];
