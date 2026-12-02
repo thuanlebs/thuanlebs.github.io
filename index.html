@@ -214,8 +214,7 @@
         inset: 0;
         z-index: 0;
         pointer-events: none;
-        background:
-          radial-gradient(
+        background: radial-gradient(
             60% 50% at 75% 30%,
             rgba(255, 90, 31, 0.18),
             transparent 70%
@@ -231,8 +230,7 @@
         inset: 0;
         z-index: 0;
         pointer-events: none;
-        background-image:
-          linear-gradient(var(--line) 1px, transparent 1px),
+        background-image: linear-gradient(var(--line) 1px, transparent 1px),
           linear-gradient(90deg, var(--line) 1px, transparent 1px);
         background-size: 64px 64px;
         opacity: 0.25;
@@ -489,8 +487,7 @@
         position: relative;
         height: 34px;
         border-radius: 8px;
-        background:
-          repeating-linear-gradient(
+        background: repeating-linear-gradient(
             90deg,
             rgba(255, 255, 255, 0.07) 0 1px,
             transparent 1px 10%
@@ -794,6 +791,7 @@
         margin: 2px 0;
       }
       .tl span {
+        display: block;
         color: var(--mute);
         font-size: 15px;
       }
@@ -881,8 +879,7 @@
         position: fixed;
         inset: 0;
         z-index: 40;
-        background:
-          radial-gradient(
+        background: radial-gradient(
             70% 60% at 80% 10%,
             rgba(255, 90, 31, 0.14),
             transparent 70%
@@ -1395,8 +1392,8 @@
         }
         $("tl").innerHTML = tl
           .map(
-            ([t, b, s]) =>
-              `<li><time>${t}</time><b>${b}</b><span>${s}</span></li>`,
+            ([t, b, ...s]) =>
+              `<li><time>${t}</time><b>${b}</b>${s.map((x) => `<span>${x}</span>`).join("")}</li>`,
           )
           .join("");
         $("skills").innerHTML = skills
