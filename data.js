@@ -6,7 +6,7 @@
 // LIÊN HỆ — điền vào là nút tự hiện trên trang (để trống '' thì nút ẩn)
 // linkedin: dán nguyên link hồ sơ, ví dụ 'https://www.linkedin.com/in/ten-cua-ban'
 // zalo: số điện thoại Zalo, viết liền, ví dụ '0901234567'
-const contact={linkedin:'',zalo:''};
+const contact = { linkedin: "", zalo: "" };
 
 // Đường dẫn GitHub gốc
 const GH = "https://github.com/thuanlebs/";
@@ -217,7 +217,7 @@ const tl = [
   [
     "01/2026 – 04/2026",
     "Sales Executive · Tech Horizon Corp",
-    "Pipeline dữ liệu với Airbyte, Airflow, dbt, ClickHouse; dashboard Cube.js và ReactJS",
+    "Hỗ trợ đội kinh doanh trong quy trình bán hàng cho khách hàng doanh nghiệp",
   ],
   [
     "09/2024 – 01/2026",
@@ -231,14 +231,21 @@ const tl = [
   ],
   [
     "2026",
-    "Chứng chỉ",
-    "NVIDIA Deep Learning Institute",
+    "Chứng chỉ · NVIDIA Deep Learning Institute",
     "AI for Anomaly Detection",
   ],
 ];
 
 // Kỹ năng: [nhóm, [danh sách]]
 const skills = [
+  [
+    "Kinh doanh",
+    [
+      "Hỗ trợ bán hàng B2B",
+      "Trình bày giải pháp kỹ thuật cho khách hàng",
+      "Phân tích và chấm điểm lead",
+    ],
+  ],
   ["Ngôn ngữ lập trình", ["Python", "Java", "JavaScript", "SQL"]],
   ["Web", ["Spring Boot", "Flask", "Django", "React", "Vite", "Material UI"]],
   ["Dữ liệu", ["Airbyte", "Airflow", "dbt", "ClickHouse", "Cube.js", "MySQL"]],
@@ -261,5 +268,6 @@ const roles = [
   "kỹ sư phần mềm",
   "data engineer",
   "nhà nghiên cứu NLP tiếng Việt",
+  "người làm sales hiểu công nghệ",
   "người nối kỹ thuật với khách hàng",
 ];
