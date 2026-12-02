@@ -6,18 +6,18 @@ Trang tĩnh thuần HTML/CSS/JS, không cần build. Sửa file, commit lên nh�
 
 ## Sửa nội dung ở đâu
 
-| Muốn đổi | Sửa file | Tìm |
-| --- | --- | --- |
-| Dự án (tên, mô tả, gạch đầu dòng, công nghệ, link repo) | `data.js` | `const P=[` |
-| 4 con số ở đầu trang | `data.js` | `const specs=` |
-| Biểu đồ nghiên cứu | `data.js` | `const meters=` |
-| Kinh nghiệm, học vấn | `data.js` | `const tl=` |
-| Kỹ năng | `data.js` | `const skills=` |
-| Chứng chỉ (ảnh + PDF) | `data.js` + thư mục `certs/` | `const certs` |
-| Các vai trò chạy chữ "Tôi là …" | `data.js` | `const roles=` |
-| Lời giới thiệu, dòng trạng thái, tiêu đề các phần, chân trang | `index.html` | tìm theo chữ đang hiện trên trang |
-| Con số 90% to ở phần nghiên cứu | `index.html` | `id="drop"` và `countUp($('drop'),90)` |
-| Màu sắc | `index.html` | `:root{` ở đầu thẻ `<style>` (`--acc` là màu cam chính) |
+| Muốn đổi                                                      | Sửa file                     | Tìm                                                     |
+| ------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------- |
+| Dự án (tên, mô tả, gạch đầu dòng, công nghệ, link repo)       | `data.js`                    | `const P=[`                                             |
+| 4 con số ở đầu trang                                          | `data.js`                    | `const specs=`                                          |
+| Biểu đồ nghiên cứu                                            | `data.js`                    | `const meters=`                                         |
+| Kinh nghiệm, học vấn                                          | `data.js`                    | `const tl=`                                             |
+| Kỹ năng                                                       | `data.js`                    | `const skills=`                                         |
+| Chứng chỉ (ảnh + PDF)                                         | `data.js` + thư mục `certs/` | `const certs`                                           |
+| Các vai trò chạy chữ "Tôi là …"                               | `data.js`                    | `const roles=`                                          |
+| Lời giới thiệu, dòng trạng thái, tiêu đề các phần, chân trang | `index.html`                 | tìm theo chữ đang hiện trên trang                       |
+| Con số 90% to ở phần nghiên cứu                               | `index.html`                 | `id="drop"` và `countUp($('drop'),90)`                  |
+| Màu sắc                                                       | `index.html`                 | `:root{` ở đầu thẻ `<style>` (`--acc` là màu cam chính) |
 
 ### Thêm một dự án
 
@@ -33,7 +33,7 @@ Chép một khối `{ ... },` trong `const P=[` rồi sửa:
 - `cat`: `'ai'`, `'web'` hoặc `'data'` (quyết định nằm ở nút lọc nào)
 - `ic`: biểu tượng: `search`, `box`, `chart`, `car`, `grid`, `db`, `bed`, `cart`, `code`
 - `feat:1` gắn nhãn **Nổi bật**
-- `priv:1` ẩn link và ghi "Riêng tư · demo khi phỏng vấn"; khi chuyển repo sang Public thì đổi thành `priv:0`
+<!-- - `priv:1` ẩn link và ghi "Riêng tư · demo khi phỏng vấn"; khi chuyển repo sang Public thì đổi thành `priv:0` -->
 
 > Giữ đúng dấu phẩy giữa các khối và nháy đơn `'...'` quanh chữ. Nếu trang bị trắng sau khi sửa, thường là thiếu dấu phẩy hoặc nháy.
 

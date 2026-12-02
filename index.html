@@ -214,7 +214,8 @@
         inset: 0;
         z-index: 0;
         pointer-events: none;
-        background: radial-gradient(
+        background:
+          radial-gradient(
             60% 50% at 75% 30%,
             rgba(255, 90, 31, 0.18),
             transparent 70%
@@ -230,7 +231,8 @@
         inset: 0;
         z-index: 0;
         pointer-events: none;
-        background-image: linear-gradient(var(--line) 1px, transparent 1px),
+        background-image:
+          linear-gradient(var(--line) 1px, transparent 1px),
           linear-gradient(90deg, var(--line) 1px, transparent 1px);
         background-size: 64px 64px;
         opacity: 0.25;
@@ -487,7 +489,8 @@
         position: relative;
         height: 34px;
         border-radius: 8px;
-        background: repeating-linear-gradient(
+        background:
+          repeating-linear-gradient(
             90deg,
             rgba(255, 255, 255, 0.07) 0 1px,
             transparent 1px 10%
@@ -879,7 +882,8 @@
         position: fixed;
         inset: 0;
         z-index: 40;
-        background: radial-gradient(
+        background:
+          radial-gradient(
             70% 60% at 80% 10%,
             rgba(255, 90, 31, 0.14),
             transparent 70%
@@ -1532,7 +1536,7 @@
         const link = (p) => {
           const r = [p.repo, p.repo2].filter(Boolean);
           return p.priv
-            ? `<small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Riêng tư · demo khi phỏng vấn</small>`
+            ? `<small><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></small>`
             : `<span>${r.map((x) => `<a href="${GH}${x}" target="_blank" rel="noopener">${x} ↗</a>`).join(" · ")}</span>`;
         };
         let cur = "all";
