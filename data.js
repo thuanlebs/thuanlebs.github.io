@@ -260,10 +260,10 @@ const tl = [
   ],
   [
     "2024",
-    "Giải Khuyến khích NCKH sinh viên cấp trường · ĐH Mở TP.HCM",
+    "Giải Khuyến khích NCKH cấp trường · Trường Đại Học Mở Thành Phố Hồ Chí Minh",
     // "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases).Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết.",
     "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases).",
-    "Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo.",
+    "Sinh viên nghiên cứu: thu thập dữ liệu, nghiên cứu bộ phân lớp học máy. Mô hình EfficientNetB3 nhận diện 13 loại bệnh, độ chính xác khoảng 85%",
   ],
 ];
 
