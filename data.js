@@ -235,7 +235,7 @@ const tl = [
   [
     "Giải thưởng",
     "Giải Khuyến khích Nghiên cứu khoa học sinh viên cấp trường",
-    "Ghi nhận cho đề tài nghiên cứu khoa học thực hiện trong thời gian học đại học",
+    "Đề tài: Nhận diện sâu bệnh trên cây trồng bằng AI, giúp phát hiện sớm để kịp thời xử lý",
   ],
   [
     "2026",
