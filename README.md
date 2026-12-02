@@ -13,6 +13,7 @@ Trang tĩnh thuần HTML/CSS/JS, không cần build. Sửa file, commit lên nh�
 | Biểu đồ nghiên cứu | `data.js` | `const meters=` |
 | Kinh nghiệm, học vấn | `data.js` | `const tl=` |
 | Kỹ năng | `data.js` | `const skills=` |
+| Chứng chỉ (ảnh + PDF) | `data.js` + thư mục `certs/` | `const certs` |
 | Các vai trò chạy chữ "Tôi là …" | `data.js` | `const roles=` |
 | Lời giới thiệu, dòng trạng thái, tiêu đề các phần, chân trang | `index.html` | tìm theo chữ đang hiện trên trang |
 | Con số 90% to ở phần nghiên cứu | `index.html` | `id="drop"` và `countUp($('drop'),90)` |

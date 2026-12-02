@@ -294,6 +294,19 @@ const skills = [
   ["Ngoại ngữ", ["Tiếng Việt", "Tiếng Anh"]],
 ];
 
+// CHỨNG CHỈ — thêm chứng chỉ mới: bỏ ảnh (.jpg/.png) và file PDF vào thư mục certs/, rồi chép thêm một khối { ... }
+// img: ảnh hiển thị   pdf: file PDF gốc (để '' nếu không có)   id: mã chứng chỉ (để '' nếu không có)
+const certs = [
+  {
+    name: "Applications of AI for Anomaly Detection",
+    issuer: "NVIDIA Deep Learning Institute",
+    date: "03/2026",
+    img: "certs/nvidia-anomaly-detection.jpg",
+    pdf: "certs/nvidia-anomaly-detection.pdf",
+    id: "vEHiHm0ISZqgveUTfp44ZA",
+  },
+];
+
 // Các vai trò hiện lần lượt ở dòng "Tôi là ..."
 const roles = [
   "kỹ sư phần mềm",

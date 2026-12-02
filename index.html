@@ -1095,6 +1095,137 @@
           sans-serif;
         font-style: normal;
       }
+      .certs {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+        gap: 20px;
+      }
+      .cert {
+        border-radius: 20px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition:
+          transform 0.25s,
+          border-color 0.25s,
+          box-shadow 0.25s;
+      }
+      .cert:hover {
+        transform: translateY(-4px);
+        border-color: #3a4256;
+        box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8);
+      }
+      .cert button.thumb {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 0;
+        background: #fff;
+        cursor: zoom-in;
+        aspect-ratio: 1400/1000;
+        overflow: hidden;
+      }
+      .cert button.thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+        display: block;
+        transition: transform 0.4s;
+      }
+      .cert:hover button.thumb img {
+        transform: scale(1.03);
+      }
+      .cert .cb {
+        padding: 20px 22px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .cert .ci {
+        font:
+          13px "Geist Mono",
+          monospace;
+        color: var(--sky);
+      }
+      .cert h3 {
+        font-size: 19px;
+      }
+      .cert .cm {
+        font-size: 14px;
+        color: var(--mute);
+      }
+      .cert .cid {
+        font:
+          12.5px "Geist Mono",
+          monospace;
+        color: var(--mute);
+        overflow-wrap: anywhere;
+      }
+      .cert .cl {
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        margin-top: 8px;
+        font-size: 14px;
+      }
+      .cert .cl a,
+      .cert .cl button {
+        color: var(--acc2);
+        font:
+          500 14px Geist,
+          sans-serif;
+        background: none;
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+        text-decoration: none;
+        min-height: 32px;
+      }
+      .cert .cl a:hover,
+      .cert .cl button:hover {
+        text-decoration: underline;
+      }
+      #lb {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(5, 6, 9, 0.92);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: max(3vw, 16px);
+        cursor: zoom-out;
+      }
+      #lb.on {
+        display: flex;
+        animation: fade 0.25s;
+      }
+      #lb img {
+        max-width: min(1100px, 100%);
+        max-height: 100%;
+        border-radius: 12px;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+        background: #fff;
+      }
+      #lb button {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        background: var(--card);
+        color: var(--ink);
+        font:
+          500 15px Geist,
+          sans-serif;
+        cursor: pointer;
+      }
     </style>
     <script>
       document.documentElement.classList.add("js");
@@ -1108,6 +1239,7 @@
         ><a class="l hide" href="#nghien-cuu">Nghiên cứu</a
         ><a class="l" href="#du-an">Dự án</a
         ><a class="l hide" href="#kinh-nghiem">Kinh nghiệm</a
+        ><a class="l hide" href="#chung-chi">Chứng chỉ</a
         ><a class="l" href="#lien-he">Liên hệ</a>
       </div>
     </nav>
@@ -1216,6 +1348,14 @@
       </div>
     </section>
 
+    <section class="band" id="chung-chi">
+      <div class="wrap">
+        <p class="kick rv">// chứng chỉ</p>
+        <h2 class="rv">Chứng chỉ</h2>
+        <p class="sub rv">Bấm vào ảnh để xem cỡ lớn, hoặc mở bản PDF gốc.</p>
+        <div class="certs" id="certs"></div>
+      </div>
+    </section>
     <footer class="band" id="lien-he">
       <div class="glow2"></div>
       <div class="wrap">
@@ -1244,6 +1384,10 @@
       </div>
     </footer>
 
+    <div id="lb" role="dialog" aria-modal="true" aria-label="Xem chứng chỉ">
+      <button type="button" id="lbClose">Đóng ✕</button
+      ><img id="lbImg" alt="" />
+    </div>
     <div
       id="show"
       role="dialog"
@@ -1306,6 +1450,49 @@
           document
             .querySelectorAll(".social")
             .forEach((el) => (el.innerHTML = s));
+        }
+        {
+          const box = document.getElementById("certs");
+          const list = typeof certs !== "undefined" ? certs : [];
+          const e = (s) =>
+            String(s ?? "").replace(
+              /[&<>"']/g,
+              (m) =>
+                ({
+                  "&": "&amp;",
+                  "<": "&lt;",
+                  ">": "&gt;",
+                  '"': "&quot;",
+                  "'": "&#39;",
+                })[m],
+            );
+          if (!list.length)
+            document.getElementById("chung-chi").style.display = "none";
+          box.innerHTML = list
+            .map(
+              (c, i) =>
+                `<article class="cert">${c.img ? `<button class="thumb" type="button" data-i="${i}" aria-label="Xem ảnh chứng chỉ ${e(c.name)}"><img src="${e(c.img)}" alt="Chứng chỉ ${e(c.name)}" loading="lazy"></button>` : ""}<div class="cb"><span class="ci">${e(c.issuer)} · ${e(c.date)}</span><h3>${e(c.name)}</h3>${c.id ? `<span class="cid">Mã chứng chỉ: ${e(c.id)}</span>` : ""}<div class="cl">${c.img ? `<button type="button" data-i="${i}">Xem ảnh</button>` : ""}${c.pdf ? `<a href="${e(c.pdf)}" target="_blank" rel="noopener">Mở PDF ↗</a>` : ""}</div></div></article>`,
+            )
+            .join("");
+          const lb = document.getElementById("lb"),
+            li = document.getElementById("lbImg");
+          const closeLb = () => {
+            lb.classList.remove("on");
+            document.body.style.overflow = "";
+          };
+          box.addEventListener("click", (ev) => {
+            const b = ev.target.closest("[data-i]");
+            if (!b) return;
+            const c = list[+b.dataset.i];
+            li.src = c.img;
+            li.alt = "Chứng chỉ " + c.name;
+            lb.classList.add("on");
+            document.body.style.overflow = "hidden";
+          });
+          lb.addEventListener("click", closeLb);
+          document.addEventListener("keydown", (ev) => {
+            if (ev.key === "Escape" && lb.classList.contains("on")) closeLb();
+          });
         }
         const RM = matchMedia("(prefers-reduced-motion:reduce)").matches;
         const fmt = (n) => n.toLocaleString("vi-VN");
@@ -1461,9 +1648,13 @@
           1200,
         );
 
-        const secs = ["nghien-cuu", "du-an", "kinh-nghiem", "lien-he"].map(
-          (id) => $(id),
-        );
+        const secs = [
+          "nghien-cuu",
+          "du-an",
+          "kinh-nghiem",
+          "chung-chi",
+          "lien-he",
+        ].map((id) => $(id));
         const onScroll = () => {
           const h = document.documentElement,
             p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
