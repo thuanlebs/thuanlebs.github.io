@@ -230,6 +230,11 @@ const tl = [
     "Đang học thêm văn bằng hai Ngôn ngữ Anh",
   ],
   [
+    "Giải thưởng",
+    "Giải Khuyến khích Nghiên cứu khoa học sinh viên cấp trường",
+    "Ghi nhận cho đề tài nghiên cứu khoa học thực hiện trong thời gian học đại học",
+  ],
+  [
     "2026",
     "Chứng chỉ · NVIDIA Deep Learning Institute",
     "AI for Anomaly Detection",
