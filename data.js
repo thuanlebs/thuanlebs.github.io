@@ -3,6 +3,11 @@
 //  Lưu ý: giữ đúng dấu phẩy, nháy đơn '...' và ngoặc [ ] { }
 // ============================================================
 
+// LIÊN HỆ — điền vào là nút tự hiện trên trang (để trống '' thì nút ẩn)
+// linkedin: dán nguyên link hồ sơ, ví dụ 'https://www.linkedin.com/in/ten-cua-ban'
+// zalo: số điện thoại Zalo, viết liền, ví dụ '0901234567'
+const contact={linkedin:'',zalo:''};
+
 // Đường dẫn GitHub gốc
 const GH='https://github.com/thuanlebs/';
 
