@@ -16,7 +16,7 @@ const GH = "https://github.com/thuanlebs/";
 
 // 4 con số ở đầu trang: [số, đơn vị phía sau, nhãn]
 const specs = [
-  [9, "", "dự án giới thiệu"],
+  [10, "", "dự án giới thiệu"],
   [3, "", "repo nghiên cứu 2026"],
   [16, " th", "làm data engineering"],
   [19350, "", "cặp hỏi đáp y tế đã xử lý"],
@@ -89,6 +89,27 @@ const P = [
       "Chỉ dùng dữ liệu hợp lệ, không cào trái điều khoản",
     ],
     tags: ["Python", "Lead scoring", "Kaggle", "Retrieval"],
+  },
+  {
+    cat: "ai",
+    ic: "grid",
+    name: "Nhận dạng sâu bệnh lá lúa",
+    year: "2023",
+    st: "Giải KK NCKH cấp trường",
+    priv: 0,
+    sum: "Đề tài NCKH sinh viên tại ĐH Mở TP.HCM: nhận dạng bệnh trên lá lúa từ ảnh chụp, giúp nông dân phát hiện bệnh sớm.",
+    pts: [
+      "Bộ dữ liệu 13 lớp (12 bệnh + lúa khỏe), khoảng 100 ảnh mỗi lớp",
+      "Transfer learning với EfficientNetB3, tăng cường dữ liệu, độ chính xác khoảng 85%",
+      "Phụ trách thu thập dữ liệu và nghiên cứu các bộ phân lớp học máy",
+    ],
+    tags: [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "EfficientNetB3",
+      "Computer Vision",
+    ],
   },
   {
     cat: "web",
@@ -240,8 +261,8 @@ const tl = [
   [
     "2024",
     "Giải Khuyến khích NCKH sinh viên cấp trường · ĐH Mở TP.HCM",
-    "Đề tài: Sâu bệnh hại lúa (Rice Pests and Diseases)",
-    "Sinh viên nghiên cứu: thu thập, phân tích dữ liệu và viết báo cáo tổng kết.",
+    "Đề tài: Xây dựng mô hình nhận dạng sâu bệnh trên lá lúa bằng thị giác máy tính",
+    "Thành viên nhóm 3 người: thu thập dữ liệu, nghiên cứu bộ phân lớp học máy. Mô hình EfficientNetB3 nhận diện 13 loại bệnh, độ chính xác khoảng 85%",
   ],
 ];
 
